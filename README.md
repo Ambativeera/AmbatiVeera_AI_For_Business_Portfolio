@@ -11,7 +11,7 @@ These projects prepared me to evaluate whether a model would be useful in a busi
 
 AI Statement<br>
 
-I used Gemini in Google Colab to help write code and explanations for the Wine project, including the plot comparing predictions with actual classes. I checked what the plot showed against the score for the full test set. In the SMS project, I used AI to review the training code, spot a duplicated training step, and revise how the test set was kept separate. I also used AI to help draft this portfolio reflection from my earlier project work.<br>
+I used Gemini in Google Colab to help write code and explanations for the Wine project, including the plot comparing predictions with actual classes. I checked what the plot showed against the score for the full test set. In the SMS project, I used AI to review the training code, spot a duplicated training step, and revise how the test set was kept separate.<br>
 
 Projects completed in this course:<br>
 
