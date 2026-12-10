@@ -24,4 +24,4 @@ Projects completed in this course:<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 Link to the Project Notebooks:<br>
-https://colab.research.google.com/drive/1EGTuibH3i5CxV1g7s-tfWvHi05KSlLsK?usp=sharing<br>
+(https://drive.google.com/drive/folders/1jXzi0dQBvp-u0vIlZCWjkzWct2-poy3U?usp=sharing)<br>
